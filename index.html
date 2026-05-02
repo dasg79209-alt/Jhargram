@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ঝাড়গ্রাম বৃষ্টির ডায়েরি</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #0f172a;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('57452.jpg') center/cover;
+            padding: 20px;
+        }
+        h1 { font-size: 2rem; color: #38bdf8; margin-bottom: 10px; }
+        
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 10px;
+        }
+
+        /* এনিমেশন সেটআপ */
+        .photo-section {
+            margin-bottom: 40px;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .photo-section.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .photo-card {
+            width: 100%;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            background: #1e293b;
+        }
+        .photo-card img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+        .text-content {
+            padding: 20px;
+        }
+        .text-content h2 {
+            font-size: 1.3rem;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+        .text-content p {
+            font-size: 1rem;
+            line-height: 1.5;
+            color: #cbd5e1;
+        }
+        .alert {
+            border-left: 4px solid #ef4444;
+            background: rgba(239, 68, 68, 0.1);
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: #020617;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ঝাড়গ্রামের বৃষ্টির দিন</h1>
+    <p>ছবিতে ধরা পড়া শহরের কিছু মুহূর্ত</p>
+</header>
+
+<div class="container">
+
+    <div class="photo-section">
+        <div class="photo-card">
+            <img src="57439.jpg" alt="ছবি ১">
+            <div class="text-content">
+                <h2>১. ভেজা পিচ রাস্তা</h2>
+                <p>বৃষ্টির ছোঁয়ায় ঝাড়গ্রামের রাস্তাগুলো যেন নতুন প্রাণ ফিরে পেয়েছে।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="photo-section">
+        <div class="photo-card">
+            <img src="57442.jpg" alt="ছবি ২">
+            <div class="text-content">
+                <h2>২. রঙিন দালান</h2>
+                <p>আকাশের মেঘলা ভাব আর বাড়ির উজ্জ্বল রঙের বৈপরীত্য।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="photo-section">
+        <div class="photo-card">
+            <img src="57447.jpg" alt="ছবি ৩">
+            <div class="text-content">
+                <h2>৩. নির্জন দোলনা</h2>
+                <p>বৃষ্টির কারণে মাঠ এখন ফাঁকা, দোলনাগুলো অপেক্ষায় আছে রোদের।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="photo-section">
+        <div class="photo-card">
+            <img src="57450.jpg" alt="ছবি ৪">
+            <div class="text-content">
+                <h2>৪. সতেজ গাছপালা</h2>
+                <p>বৃষ্টির জলে ধুয়ে সতেজ হয়ে দাঁড়িয়ে আছে ঝাড়গ্রামের চিরচেনা সবুজ গাছ।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="photo-section">
+        <div class="photo-card">
+            <img src="57452.jpg" alt="ছবি ৫">
+            <div class="text-content">
+                <h2>৫. মেঘলা গোধূলি</h2>
+                <p>বিদ্যুতের তারের জালে জড়িয়ে আছে শহরের মেঘলা আকাশের গল্প।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="photo-section">
+        <div class="photo-card">
+            <img src="57454.jpg" alt="ছবি ৬">
+            <div class="text-content">
+                <h2>৬. সজীব পাতা</h2>
+                <p>পাতার ওপর জমে থাকা বৃষ্টির ফোঁটা এক অনন্য অনুভূতির সৃষ্টি করে।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="photo-section">
+        <div class="photo-card">
+            <img src="57458.jpg" alt="ছবি ৭">
+            <div class="text-content">
+                <h2>৭. শহরের কোণ</h2>
+                <p>বৃষ্টির বিকেল আর শহরের পুরানো দেওয়াল—সব মিলিয়ে এক অদ্ভুত মায়া।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="photo-section">
+        <div class="photo-card">
+            <img src="57459.jpg" alt="ছবি ৮">
+            <div class="text-content">
+                <h2>৮. ব্যস্ত মোড়ের পায়রা</h2>
+                <p>বৃষ্টির মাঝে একটু খাবারের খোঁজে পায়রাদের আনাগোনা।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="photo-section">
+        <div class="photo-card">
+            <img src="57460.jpg" alt="ছবি ৯">
+            <div class="text-content">
+                <h2>৯. ভেজা গলি পথ</h2>
+                <p>বৃষ্টির পর শহরের ভেজা গলি দিয়ে হেঁটে চলার আলাদা এক আমেজ।</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="photo-section">
+        <div class="photo-card">
+            <img src="57465.jpg" alt="ছবি ১০">
+            <div class="text-content">
+                <h2 style="color: #ef4444;">১০. পাঁচ মাথার মোড়ের দুর্ভোগ</h2>
+                <p>তীব্র বৃষ্টির ফলে পাঁচ মাথার মোড়ে হাঁটু সমান জল। সাধারণ মানুষের যাতায়াতে প্রচণ্ড অসুবিধা হচ্ছে।</p>
+                <div class="alert">⚠️ প্রশাসনের দ্রুত পদক্ষেপ প্রয়োজন।</div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 02 May 2026 | CAPTURE BY { GOPU } </p>
+</footer>
+
+<script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('show');
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.photo-section').forEach((el) => observer.observe(el));
+</script>
+
+</body>
+</html>
